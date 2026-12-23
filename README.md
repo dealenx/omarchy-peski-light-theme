@@ -7,7 +7,7 @@ ink on sand.
 
 The same desktop without windows:
 
-![Peski Light desktop](screenshot.png)
+![Peski Light desktop](screenshot.webp)
 
 The palette, and part of the groundwork this theme was built on, come from
 [bjarneo/omarchy-snow-theme](https://github.com/bjarneo/omarchy-snow-theme).
