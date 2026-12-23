@@ -19,12 +19,11 @@ Peski Light keeps that palette and pairs it with sand-dune wallpapers.
 omarchy theme install https://github.com/dealenx/omarchy-peski-light-theme
 ```
 
-## Wallpapers
+## Wallpaper
 
-1. sand dunes at moonrise (3840×2160)
-2. rose dunes (2560×1600)
+sand dunes at moonrise (3840×2160)
 
 ## Credits
 
 - Palette and theme structure: [omarchy-snow-theme](https://github.com/bjarneo/omarchy-snow-theme) by bjarneo
-- Wallpapers: sand dunes at moonrise is from [dealenx/dotfiles](https://github.com/dealenx/dotfiles); rose dunes is from [wallhaven.cc](https://wallhaven.cc)
+- Wallpaper: sand dunes at moonrise, from [dealenx/dotfiles](https://github.com/dealenx/dotfiles)
