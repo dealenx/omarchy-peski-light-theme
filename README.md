@@ -5,6 +5,10 @@ ink on sand.
 
 ![Peski Light preview](preview.png)
 
+The same desktop without windows:
+
+![Peski Light desktop](screenshot.png)
+
 The palette, and part of the groundwork this theme was built on, come from
 [bjarneo/omarchy-snow-theme](https://github.com/bjarneo/omarchy-snow-theme).
 Peski Light keeps that palette and pairs it with sand-dune wallpapers.
